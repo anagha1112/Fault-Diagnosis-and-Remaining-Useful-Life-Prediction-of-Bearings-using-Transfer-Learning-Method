@@ -1,0 +1,1 @@
+# Fault-Diagnosis-and-Remaining-Useful-Life-Prediction-of-Bearings-using-Transfer-Learning-Method
